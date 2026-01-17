@@ -1,0 +1,18 @@
+{
+    "$schema": "schema.json",
+    "actions": [
+		{
+			"verb": "joinHubSite",
+			"hubSiteId": "33b72719-0272-4721-a1d2-2ddfcc7769b3"
+		},
+		{
+			"verb": "setRegionalSettings",
+			"timeZone": 73, /* Perth Time */
+			"locale": 3081, /* Australia */
+			"sortOrder": 25, /* General */
+			"hourFormat": "12"
+		}
+    ],
+    "bindata": { },
+    "version": 1
+};
