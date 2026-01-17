@@ -7,7 +7,7 @@
 #-----------------------------------------------------------------------------------------------------------
 
 $CSVFile =  "ListUsers.csv"
-$Domain =  "racwa" # "racwa"
+$Domain =  "xxx" # "Add your domain here"
 $RACAdminSite = "https://$Domain-admin.sharepoint.com"
 
 $SMSIntranetSite = "https://$Domain.sharepoint.com/sites/Ops-SalesMemberService2"

@@ -7,10 +7,10 @@
 #-----------------------------------------------------------------------------------------------------------
 
 $CSVFile =  "ListUsers.csv"
-$Domain =  "racwa" # "racwa"
+$Domain =  "xxx" # "Add your domain here"
 $RACAdminSite = "https://$Domain-admin.sharepoint.com"
 
-$ITTeamSite = "https://racwa.sharepoint.com/sites/GITAllStaffMT"
+$ITTeamSite = "https://$Dommain.sharepoint.com/sites/GITAllStaffMT"
 
 $ITGroup  = "GIT - All Staff Visitors"
 

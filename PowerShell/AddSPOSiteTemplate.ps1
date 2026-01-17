@@ -16,10 +16,10 @@
 #-----------------------------------------------------------------------------------------------------------
 
 $tempFile = "c:\temp\HubsiteInfo.txt"
-$JSONFile =  "C:\Users\liong0d\RACWA\RAC - Intranet Project - General\Development\Scripts\SiteTemplate.json"
-$TeamJSONFile = "C:\Users\liong0d\RACWA\RAC - Intranet Project - General\Development\Scripts\TeamTemplate.json"
+$JSONFile =  "C:\Users\\xx\SiteTemplate.json"
+$TeamJSONFile = "C:\Users\xxx\TeamTemplate.json"
 
-$Domain = "racwa"
+$Domain = "xxx" # "Add your domain here"
 $RACAdminSite = "https://$Domain-admin.sharepoint.com"
 $RACIntranetSite = "https://$Domain.sharepoint.com"
 

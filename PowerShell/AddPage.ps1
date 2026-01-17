@@ -7,7 +7,7 @@ Add-Type -Path "C:\Projects\Intranet\SMS\Assemblies\Microsoft.SharePoint.dll"
 Add-Type -Path "C:\Projects\Intranet\SMS\Assemblies\Microsoft.SharePoint.Client.ServerRuntime.dll"
 
 
-$url = "https://racwa.sharepoint.com/sites/sharedservices"
+$url = "https://xxx.sharepoint.com/sites/sharedservices"
 [Microsoft.SharePoint.Client.ClientContext] $ctx = New-Object Microsoft.SharePoint.Client.ClientContext($url)
 
 $UserName = "saliong0d@rac.com.au"

@@ -9,12 +9,12 @@
 #-----------------------------------------------------------------------------------------------------------
 
 #Variables
-$RACSite =   "https://asggroupcrm.sharepoint.com"
-$IntranetUrl =  $RACSite  #"$RACSite/sites/intranet"
-$HRUrl = "$RACSite/sites/HR"
-$AboutUsUrl = "$RACSite/sites/AboutUs"
-$GoingWhereUrl = "$RACSite/sites/wherewearegoing"
-$SharedServicesUrl = "$RACSite/sites/sharedservices"
+$IntranetSite =   "https://asggroupcrm.sharepoint.com"
+$IntranetUrl =  $IntranetSite  #"enter URL"
+$HRUrl = "$IntranetSite/sites/HR"
+$AboutUsUrl = "$IntranetSite/sites/AboutUs"
+$GoingWhereUrl = "$IntranetSite/sites/wherewearegoing"
+$SharedServicesUrl = "$IntranetSite/sites/sharedservices"
 $isMegaMenuDeleted = 'n'
 $isAddMegaMenu = 'n'
 

@@ -4,10 +4,10 @@
 #	1. Go to https://fabricweb.z5.web.core.windows.net/pr-deploy-site/refs/heads/master/theming-designer/index.html to generate the PowerShell code
 #-----------------------------------------------------------------------------------------------------------
 
-$RACAdminSite = "https://racwa-admin.sharepoint.com"
-$RACPrimaryTheme = "RAC Intranet Theme"
-$RACDefaultTheme = "RAC Default Intranet Theme"
-$RACTeamTheme = "RAC Team Theme"
+$RACAdminSite = "https://xxxx-admin.sharepoint.com"
+$RACPrimaryTheme = "xx Intranet Theme"
+$RACDefaultTheme = "xx Default Intranet Theme"
+$RACTeamTheme = "xx Team Theme"
 
 $PrimaryColours  = @{
 	"themePrimary" = "#ffd100";
